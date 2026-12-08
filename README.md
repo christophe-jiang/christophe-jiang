@@ -3,7 +3,7 @@
 ```console
 $ whoami
 christophe-jiang
-
+```
 ## 🧑‍💻 About Me
 
 - 🔭 Currently working on: a "quick fix" from 2021
