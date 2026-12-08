@@ -24,19 +24,6 @@ christophe-jiang
 | **Documentation** | Vibes |
 | **Security** | `christophe-jiang` (see username) |
 
-## 📊 Stats
-
-```
-Commits this year ............ 1,337
-  "fix" ...................... 1,200
-  "fix fix" .................. 100
-  "actually fix" ............. 36
-  "revert" ................... 1
-Bugs introduced .............. yes
-Bugs fixed ................... also yes (same ones)
-Friday deploys ............... every Friday
-Merge conflicts survived ..... 0 (I always pick "accept mine")
-```
 
 ## 🔐 Security Policy
 
